@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Clothes Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="hidden">
+    <div class="panel">
+      <div class="panel-header">
+        <div class="title">Boutique de vêtements</div>
+        <button id="btnClose" class="btn">X</button>
+      </div>
+
+      <div class="shop-body">
+        <div class="list">
+          <ul id="itemsList"></ul>
+        </div>
+        <div class="preview">
+          <div class="preview-title">Prévisualisation</div>
+          <div class="preview-body">
+            <p id="previewLabel">Sélectionne un article</p>
+            <p id="previewInfo"></p>
+            <button id="btnTry" class="btn" disabled>Essayer (preview)</button>
+            <button id="btnBuy" class="btn primary" disabled>Acheter</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
